@@ -72,7 +72,7 @@ AI-Job-Recommendation-Agent/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/AI-Job-Recommendation-Agent.git
+git clone https://github.com/omkareswarich/AI-Job-Recommendation-Agent.git
 cd AI-Job-Recommendation-Agent
 ```
 
